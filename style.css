@@ -1,0 +1,29 @@
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+
+.menu a {
+  display: block;
+  margin: 15px;
+  font-size: 20px;
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 85%;
+}
+
+th, td {
+  border: 1px solid #334155;
+  padding: 10px;
+}
+
+th {
+  background: #1e293b;
+}
